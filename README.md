@@ -2,6 +2,8 @@
 
 A static, all-in-browser search and browse layer over the 785 records of the UP Open University repository (https://repository.upou.edu.ph, DSpace 7). Browse by collection, faculty, type, topic and tag; keyword + semantic search; maps of related items; view lists. Full texts stay in the official repository and every item links back to it. Summaries, Q&As, tags and related-reading notes are AI-generated and must not be cited. Not an official UPOU site.
 
+**Live:** https://ralmodiel.github.io/upou-repository-concept/ · **Search quality:** on the 50-query test (`node scripts/search-eval.mjs` in `web/`), hybrid search ranks the right record first 86% of the time and in the top 5 every time (hit@1 0.86, hit@5 1.00; checked 2026-12-09).
+
 ## Run, build, test (in `web/`)
 
 ```sh

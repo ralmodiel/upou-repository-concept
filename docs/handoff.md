@@ -43,7 +43,7 @@ Never rebuild `dist` while the e2e runs.
 - Summaries: `summarize.py` is still running (data/summaries.jsonl holds about 92 of 785 items; `audit.py` counted 38 assembled into the site at the last run). Re-run `assemble.py` then `related.py` then `assemble.py` and rebuild when it finishes.
 - OCR: `ocr.py` shards 0/2 and 1/2 are still running on scanned theses; OCR text feeds chunks/summaries only after they finish (rerun `chunk.py`, embeddings for new chunks, `assemble.py`).
 - FAQs are the older set; `faq2.py` regeneration is unfinished.
-- Hybrid search quality: hit@1 0.86, hit@5 0.94 on the 50-query eval (BM25 alone 0.86 / 0.94). The weights were tuned on that same small set, so re-check with a bigger set before trusting small differences.
+- Hybrid search quality: hit@1 0.86, hit@5 1.00 on the 50-query eval (BM25 alone 0.86 / 0.98; `web/scripts/search-eval.mjs`, 2026-12-09). The weights were tuned on that same small set, so re-check with a bigger set before trusting small differences.
 
 ## Human tasks
 - UPOU operator and Data Protection Officer (DPO) details in the privacy notice are placeholders marked `[..]` (asserted by round 37); UPOU must supply them.
